@@ -1,0 +1,61 @@
+protocol,destination,metric,n,value_s
+Axelar,ethereum,p50_s,23411,41.0
+Axelar,arbitrum,p50_s,17170,37.0
+Axelar,base,p50_s,26488,32.0
+Axelar,binance,p50_s,27214,18.0
+Axelar,avalanche,p50_s,5597,17.0
+Axelar,solana,p50_s,743,19.0
+CCIP v1,ethereum,p50_s,81428,62.0
+CCIP v1,arbitrum,p50_s,10509,45.0
+CCIP v1,base,p50_s,166623,48.0
+CCIP v1,binance,p50_s,89072,44.0
+CCIP v1,avalanche,p50_s,26774,48.0
+CCIP v1,solana,p50_s,50994,34.0
+CCIP v2,ethereum,p50_s,2586,15.0
+CCIP v2,arbitrum,p50_s,592,5.0
+CCIP v2,base,p50_s,2135,6.0
+CCIP v2,binance,p50_s,1709,5.0
+CCIP v2,avalanche,p50_s,301,8.0
+CCIP v2,solana,p50_s,0,
+LayerZero V2,ethereum,p50_s,820040,32.0
+LayerZero V2,arbitrum,p50_s,1601032,8.0
+LayerZero V2,base,p50_s,1795877,14.0
+LayerZero V2,binance,p50_s,743607,10.0
+LayerZero V2,avalanche,p50_s,179677,17.0
+LayerZero V2,solana,p50_s,195938,29.0
+NEAT (adj.),ethereum,p50_s,494,12.630286397999999
+NEAT (adj.),arbitrum,p50_s,500,1.52656617725
+NEAT (adj.),base,p50_s,500,1.4306879777500001
+NEAT (adj.),binance,p50_s,500,1.7854497732499999
+NEAT (adj.),avalanche,p50_s,492,2.8976467005
+NEAT (adj.),solana,p50_s,490,2.10332299275
+Axelar,ethereum,p95_s,23411,93.0
+Axelar,arbitrum,p95_s,17170,924.5499999999993
+Axelar,base,p95_s,26488,61.0
+Axelar,binance,p95_s,27214,50.0
+Axelar,avalanche,p95_s,5597,39.0
+Axelar,solana,p95_s,743,34.89999999999998
+CCIP v1,ethereum,p95_s,81428,120.0
+CCIP v1,arbitrum,p95_s,10509,77.0
+CCIP v1,base,p95_s,166623,82.0
+CCIP v1,binance,p95_s,89072,84.0
+CCIP v1,avalanche,p95_s,26774,79.0
+CCIP v1,solana,p95_s,50994,852.0
+CCIP v2,ethereum,p95_s,2586,48.0
+CCIP v2,arbitrum,p95_s,592,19.449999999999932
+CCIP v2,base,p95_s,2135,20.0
+CCIP v2,binance,p95_s,1709,19.0
+CCIP v2,avalanche,p95_s,301,37.0
+CCIP v2,solana,p95_s,0,
+LayerZero V2,ethereum,p95_s,820040,100.0
+LayerZero V2,arbitrum,p95_s,1601032,39.0
+LayerZero V2,base,p95_s,1795877,43.0
+LayerZero V2,binance,p95_s,743607,39.0
+LayerZero V2,avalanche,p95_s,179677,51.0
+LayerZero V2,solana,p95_s,195938,73.0
+NEAT (adj.),ethereum,p95_s,494,21.420423552324998
+NEAT (adj.),arbitrum,p95_s,500,3.9832670885999995
+NEAT (adj.),base,p95_s,500,4.731300164849997
+NEAT (adj.),binance,p95_s,500,6.6975245465
+NEAT (adj.),avalanche,p95_s,492,9.312430583449995
+NEAT (adj.),solana,p95_s,490,7.5428059622249854
