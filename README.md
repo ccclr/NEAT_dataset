@@ -1,5 +1,3 @@
-# Overall Latency Data
-
 This dataset combines cross-chain message records from Axelar, CCIP v1, CCIP v2, and LayerZero V2 with measurements from NEAT. It supports comparisons of median and tail latency across protocols for each of six destination chains.
 
 ## Repository layout
