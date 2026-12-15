@@ -1,0 +1,458 @@
+{
+  "files": 90,
+  "rows": 22020924,
+  "kept": 9094076,
+  "rule": "non-empty dvn_ts",
+  "corridors": [
+    {
+      "file": "aptos__arbitrum.csv",
+      "rows": 209310,
+      "kept": 731
+    },
+    {
+      "file": "aptos__avalanche.csv",
+      "rows": 139346,
+      "kept": 1098
+    },
+    {
+      "file": "aptos__base.csv",
+      "rows": 4196,
+      "kept": 1865
+    },
+    {
+      "file": "aptos__binance.csv",
+      "rows": 371796,
+      "kept": 194668
+    },
+    {
+      "file": "aptos__ethereum.csv",
+      "rows": 10911,
+      "kept": 2424
+    },
+    {
+      "file": "aptos__optimism.csv",
+      "rows": 69241,
+      "kept": 178
+    },
+    {
+      "file": "aptos__polygon.csv",
+      "rows": 181746,
+      "kept": 189
+    },
+    {
+      "file": "aptos__solana.csv",
+      "rows": 481,
+      "kept": 454
+    },
+    {
+      "file": "aptos__sui.csv",
+      "rows": 312,
+      "kept": 308
+    },
+    {
+      "file": "arbitrum__aptos.csv",
+      "rows": 283838,
+      "kept": 492
+    },
+    {
+      "file": "arbitrum__avalanche.csv",
+      "rows": 278310,
+      "kept": 65398
+    },
+    {
+      "file": "arbitrum__base.csv",
+      "rows": 1893948,
+      "kept": 1060064
+    },
+    {
+      "file": "arbitrum__binance.csv",
+      "rows": 565764,
+      "kept": 209116
+    },
+    {
+      "file": "arbitrum__ethereum.csv",
+      "rows": 343168,
+      "kept": 250162
+    },
+    {
+      "file": "arbitrum__optimism.csv",
+      "rows": 1755980,
+      "kept": 595643
+    },
+    {
+      "file": "arbitrum__polygon.csv",
+      "rows": 401532,
+      "kept": 100787
+    },
+    {
+      "file": "arbitrum__solana.csv",
+      "rows": 25324,
+      "kept": 25322
+    },
+    {
+      "file": "arbitrum__sui.csv",
+      "rows": 38,
+      "kept": 35
+    },
+    {
+      "file": "avalanche__aptos.csv",
+      "rows": 129585,
+      "kept": 1189
+    },
+    {
+      "file": "avalanche__arbitrum.csv",
+      "rows": 264478,
+      "kept": 70475
+    },
+    {
+      "file": "avalanche__base.csv",
+      "rows": 151167,
+      "kept": 44738
+    },
+    {
+      "file": "avalanche__binance.csv",
+      "rows": 269173,
+      "kept": 38685
+    },
+    {
+      "file": "avalanche__ethereum.csv",
+      "rows": 51212,
+      "kept": 35794
+    },
+    {
+      "file": "avalanche__optimism.csv",
+      "rows": 127888,
+      "kept": 20834
+    },
+    {
+      "file": "avalanche__polygon.csv",
+      "rows": 288838,
+      "kept": 15630
+    },
+    {
+      "file": "avalanche__solana.csv",
+      "rows": 3244,
+      "kept": 3242
+    },
+    {
+      "file": "avalanche__sui.csv",
+      "rows": 53,
+      "kept": 52
+    },
+    {
+      "file": "base__aptos.csv",
+      "rows": 1514,
+      "kept": 1328
+    },
+    {
+      "file": "base__arbitrum.csv",
+      "rows": 1678656,
+      "kept": 1015733
+    },
+    {
+      "file": "base__avalanche.csv",
+      "rows": 133889,
+      "kept": 43484
+    },
+    {
+      "file": "base__binance.csv",
+      "rows": 453933,
+      "kept": 283446
+    },
+    {
+      "file": "base__ethereum.csv",
+      "rows": 304975,
+      "kept": 250767
+    },
+    {
+      "file": "base__optimism.csv",
+      "rows": 1278515,
+      "kept": 601462
+    },
+    {
+      "file": "base__polygon.csv",
+      "rows": 243979,
+      "kept": 78655
+    },
+    {
+      "file": "base__solana.csv",
+      "rows": 67247,
+      "kept": 67213
+    },
+    {
+      "file": "base__sui.csv",
+      "rows": 150,
+      "kept": 121
+    },
+    {
+      "file": "binance__aptos.csv",
+      "rows": 195524,
+      "kept": 11688
+    },
+    {
+      "file": "binance__arbitrum.csv",
+      "rows": 693152,
+      "kept": 293488
+    },
+    {
+      "file": "binance__avalanche.csv",
+      "rows": 356802,
+      "kept": 36746
+    },
+    {
+      "file": "binance__base.csv",
+      "rows": 587409,
+      "kept": 374886
+    },
+    {
+      "file": "binance__ethereum.csv",
+      "rows": 339296,
+      "kept": 239029
+    },
+    {
+      "file": "binance__optimism.csv",
+      "rows": 209402,
+      "kept": 44065
+    },
+    {
+      "file": "binance__polygon.csv",
+      "rows": 674353,
+      "kept": 95030
+    },
+    {
+      "file": "binance__solana.csv",
+      "rows": 43111,
+      "kept": 43090
+    },
+    {
+      "file": "binance__sui.csv",
+      "rows": 125,
+      "kept": 114
+    },
+    {
+      "file": "ethereum__aptos.csv",
+      "rows": 17116,
+      "kept": 2775
+    },
+    {
+      "file": "ethereum__arbitrum.csv",
+      "rows": 303772,
+      "kept": 202230
+    },
+    {
+      "file": "ethereum__avalanche.csv",
+      "rows": 43105,
+      "kept": 29953
+    },
+    {
+      "file": "ethereum__base.csv",
+      "rows": 316294,
+      "kept": 242563
+    },
+    {
+      "file": "ethereum__binance.csv",
+      "rows": 221730,
+      "kept": 165525
+    },
+    {
+      "file": "ethereum__optimism.csv",
+      "rows": 71818,
+      "kept": 47436
+    },
+    {
+      "file": "ethereum__polygon.csv",
+      "rows": 38540,
+      "kept": 27481
+    },
+    {
+      "file": "ethereum__solana.csv",
+      "rows": 59470,
+      "kept": 59423
+    },
+    {
+      "file": "ethereum__sui.csv",
+      "rows": 1250,
+      "kept": 1246
+    },
+    {
+      "file": "optimism__aptos.csv",
+      "rows": 176581,
+      "kept": 92
+    },
+    {
+      "file": "optimism__arbitrum.csv",
+      "rows": 1609758,
+      "kept": 643674
+    },
+    {
+      "file": "optimism__avalanche.csv",
+      "rows": 130317,
+      "kept": 24103
+    },
+    {
+      "file": "optimism__base.csv",
+      "rows": 1412341,
+      "kept": 717197
+    },
+    {
+      "file": "optimism__binance.csv",
+      "rows": 179502,
+      "kept": 44179
+    },
+    {
+      "file": "optimism__ethereum.csv",
+      "rows": 126622,
+      "kept": 100335
+    },
+    {
+      "file": "optimism__polygon.csv",
+      "rows": 255681,
+      "kept": 42198
+    },
+    {
+      "file": "optimism__solana.csv",
+      "rows": 3248,
+      "kept": 3247
+    },
+    {
+      "file": "optimism__sui.csv",
+      "rows": 13,
+      "kept": 13
+    },
+    {
+      "file": "polygon__aptos.csv",
+      "rows": 178628,
+      "kept": 152
+    },
+    {
+      "file": "polygon__arbitrum.csv",
+      "rows": 329550,
+      "kept": 89888
+    },
+    {
+      "file": "polygon__avalanche.csv",
+      "rows": 253625,
+      "kept": 14004
+    },
+    {
+      "file": "polygon__base.csv",
+      "rows": 320345,
+      "kept": 78072
+    },
+    {
+      "file": "polygon__binance.csv",
+      "rows": 410546,
+      "kept": 71507
+    },
+    {
+      "file": "polygon__ethereum.csv",
+      "rows": 41848,
+      "kept": 30162
+    },
+    {
+      "file": "polygon__optimism.csv",
+      "rows": 229969,
+      "kept": 30451
+    },
+    {
+      "file": "polygon__solana.csv",
+      "rows": 1613,
+      "kept": 1611
+    },
+    {
+      "file": "polygon__sui.csv",
+      "rows": 76,
+      "kept": 74
+    },
+    {
+      "file": "solana__aptos.csv",
+      "rows": 390,
+      "kept": 390
+    },
+    {
+      "file": "solana__arbitrum.csv",
+      "rows": 21414,
+      "kept": 21407
+    },
+    {
+      "file": "solana__avalanche.csv",
+      "rows": 4286,
+      "kept": 4276
+    },
+    {
+      "file": "solana__base.csv",
+      "rows": 77436,
+      "kept": 77422
+    },
+    {
+      "file": "solana__binance.csv",
+      "rows": 48134,
+      "kept": 48128
+    },
+    {
+      "file": "solana__ethereum.csv",
+      "rows": 45335,
+      "kept": 45312
+    },
+    {
+      "file": "solana__optimism.csv",
+      "rows": 3291,
+      "kept": 3290
+    },
+    {
+      "file": "solana__polygon.csv",
+      "rows": 2560,
+      "kept": 2559
+    },
+    {
+      "file": "solana__sui.csv",
+      "rows": 15,
+      "kept": 9
+    },
+    {
+      "file": "sui__aptos.csv",
+      "rows": 208,
+      "kept": 207
+    },
+    {
+      "file": "sui__arbitrum.csv",
+      "rows": 31,
+      "kept": 31
+    },
+    {
+      "file": "sui__avalanche.csv",
+      "rows": 52,
+      "kept": 52
+    },
+    {
+      "file": "sui__base.csv",
+      "rows": 110,
+      "kept": 110
+    },
+    {
+      "file": "sui__binance.csv",
+      "rows": 233,
+      "kept": 231
+    },
+    {
+      "file": "sui__ethereum.csv",
+      "rows": 990,
+      "kept": 987
+    },
+    {
+      "file": "sui__optimism.csv",
+      "rows": 21,
+      "kept": 21
+    },
+    {
+      "file": "sui__polygon.csv",
+      "rows": 129,
+      "kept": 128
+    },
+    {
+      "file": "sui__solana.csv",
+      "rows": 20,
+      "kept": 7
+    }
+  ]
+}
