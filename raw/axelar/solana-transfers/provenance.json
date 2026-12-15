@@ -1,0 +1,80 @@
+{
+  "policy_version": 1,
+  "input_directory": "axelar-benchmark/dataset/messages",
+  "input_sha256": {
+    "ethereum__solana.csv": "141294afbdb278e7fb04255d28ce4d672398973cae6fccc1f29ea879ff9d7b18",
+    "arbitrum__solana.csv": "cc3b1350f3fe05b0f98b193e4f31d80dd8f70c65f8fab30981a6c8054b53eaa9",
+    "base__solana.csv": "9f8f06abb5c8ae76ff6127c7d4ba9daab0b344d6ca41af743c9505f5d8b7d34f",
+    "binance__solana.csv": "976cee29cccd51c6590a677514bc3d1d908a2aaad12b0b7dfb60de8c4a34cb95",
+    "avalanche__solana.csv": "1e5ee00f47cbe4a3369aa1aaa0a796c26bbe29d4630e4655574a78799b611d48"
+  },
+  "derived_sha256": {
+    "transfers.csv": "923e47771926cec0f3befa0e475c8a5763c24cd30e1538c46631db30be219e7d",
+    "unmatched_segments.csv": "0197b2fec4a370c135188a122c0ff63dde3234eb56d6ea34f3a68d1b87d6470a"
+  },
+  "counts": {
+    "ethereum": {
+      "raw_segments": 44,
+      "logical_transfers": 22,
+      "post_finality_transfers": 22,
+      "hub_stitched": 22,
+      "direct": 0,
+      "unmatched_segments": 0
+    },
+    "arbitrum": {
+      "raw_segments": 10,
+      "logical_transfers": 5,
+      "post_finality_transfers": 5,
+      "hub_stitched": 5,
+      "direct": 0,
+      "unmatched_segments": 0
+    },
+    "base": {
+      "raw_segments": 14,
+      "logical_transfers": 7,
+      "post_finality_transfers": 7,
+      "hub_stitched": 7,
+      "direct": 0,
+      "unmatched_segments": 0
+    },
+    "binance": {
+      "raw_segments": 0,
+      "logical_transfers": 0,
+      "post_finality_transfers": 0,
+      "hub_stitched": 0,
+      "direct": 0,
+      "unmatched_segments": 0
+    },
+    "avalanche": {
+      "raw_segments": 1442,
+      "logical_transfers": 713,
+      "post_finality_transfers": 709,
+      "hub_stitched": 710,
+      "direct": 3,
+      "unmatched_segments": 19
+    }
+  },
+  "totals": {
+    "raw_segments": 1510,
+    "logical_transfers": 747,
+    "post_finality_transfers": 743,
+    "hub_stitched": 744,
+    "direct": 3,
+    "unmatched_segments": 19
+  },
+  "unmatched_reasons": {
+    "missing_terminal_leg": 19
+  },
+  "post_excluded_reasons": {
+    "invalid_source_confirmation_order": 3,
+    "missing_source_confirmation": 1
+  },
+  "join": "unique exact execute_tx_hash == next tx_hash; hexadecimal normalization only; matching payload; equal link timestamps",
+  "e2e": "terminal Solana end_ts - original EVM send_ts",
+  "post_finality": "terminal Solana approved_ts - (original EVM send_ts + original call_confirm_s)",
+  "source_confirmation": "Axelarscan API call_confirm_s proxy; not independently reconstructed consensus finality",
+  "terminal_evidence": "API-reported approved/executed timestamps and 64-byte base58 signatures; 32-byte destination contract; not independently RPC-verified",
+  "missing": "unmatched segments excluded, never imputed or counted individually",
+  "solana_source": "not reconstructed by this EVM-to-Solana policy; remains excluded",
+  "scope": "six chains only; Polygon and Optimism excluded"
+}
